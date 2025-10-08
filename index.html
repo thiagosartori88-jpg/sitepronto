@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gastroclínica Cuiabá - Excelência em Cirurgia Bariátrica e Aparelho Digestivo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --verde-principal: #4A7C59;
+      --verde-escuro: #2E5233;
+      --cinza-claro: #f8f9fa;
+      --cinza-medio: #6c757d;
+      --cinza-escuro: #343a40;
+      --branco: #ffffff;
+      --sombra-suave: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      background-color: var(--cinza-claro);
+      color: var(--cinza-escuro);
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      background: var(--branco);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      box-shadow: var(--sombra-suave);
+      position: relative;
+      z-index: 1000;
+      transition: all 0.3s ease;
+    }
+
+    header:hover {
+      box-shadow: 0 6px 30px rgba(0,0,0,0.12);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo img {
+      height: 50px;
+      width: auto;
+      transition: transform 0.3s ease;
+    }
+
+    .logo:hover img {
+      transform: scale(1.05);
+    }
+
+    .logo-text {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--cinza-escuro);
+      letter-spacing: -0.5px;
+    }
+
+    .cta-button {
+      background: var(--verde-principal);
+      color: var(--branco);
+      padding: 12px 24px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .cta-button:hover {
+      background: var(--verde-escuro);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(74, 124, 89, 0.3);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: var(--branco);
+      padding: 80px 40px;
+      display: flex;
+      align-items: center;
+      gap: 60px;
+      max-width: 1200px;
+      margin: 0 auto;
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-content {
+      flex: 1;
+      animation: slideInLeft 0.8s ease-out 0.2s both;
+    }
+
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .hero-image {
+      flex: 1;
+      text-align: center;
+      animation: slideInRight 0.8s ease-out 0.4s both;
+    }
+
+    @keyframes slideInRight {
+      from {
+        opacity: 0;
+        transform: translateX(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 700;
+      color: var(--cinza-escuro);
+      line-height: 1.2;
+      margin-bottom: 30px;
+    }
+
+    .hero-cta {
+      background: var(--verde-principal);
+      color: var(--branco);
+      padding: 16px 32px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      display: inline-block;
+      transition: all 0.3s ease;
+    }
+
+    .hero-cta:hover {
+      background: var(--verde-escuro);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(74, 124, 89, 0.3);
+    }
+
+    .hero-image {
+      flex: 1;
+      text-align: center;
+    }
+
+    .hero-image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 20px;
+    }
+
+    /* ESPECIALIDADES */
+    .especialidades {
+      background: var(--branco);
+      padding: 80px 40px;
+    }
+
+    .especialidades-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 40px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .especialidade {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .especialidade-icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 20px;
+      background: var(--cinza-claro);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      color: var(--verde-principal);
+      transition: all 0.3s ease;
+    }
+
+    .especialidade:hover .especialidade-icon {
+      background: var(--verde-principal);
+      color: var(--branco);
+      transform: translateY(-5px);
+    }
+
+    .especialidade-icon svg {
+      width: 40px;
+      height: 40px;
+      fill: currentColor;
+    }
+
+    .especialidade h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--cinza-escuro);
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    /* CORPO CLÍNICO */
+    .corpo-clinico {
+      background: var(--branco);
+      padding: 80px 40px;
+      text-align: center;
+    }
+
+    .corpo-clinico h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--cinza-escuro);
+      margin-bottom: 50px;
+    }
+
+    .medicos-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px 60px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .medico {
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--cinza-escuro);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--verde-escuro);
+      color: var(--branco);
+      padding: 40px;
+      text-align: center;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-info {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .footer-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 16px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 15px;
+    }
+
+    .social-icon {
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--branco);
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .social-icon:hover {
+      background: var(--branco);
+      color: var(--verde-escuro);
+    }
+
+    /* RESPONSIVIDADE */
+    @media (max-width: 768px) {
+      header {
+        padding: 15px 20px;
+      }
+
+      .logo-text {
+        font-size: 20px;
+      }
+
+      .hero {
+        flex-direction: column;
+        padding: 60px 20px;
+        gap: 40px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+        text-align: center;
+      }
+
+      .especialidades-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+      }
+
+      .medicos-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .footer-info {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .especialidades-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <img src="images/logo.jpg" alt="Gastroclínica Cuiabá">
+      <div class="logo-text">GASTROCLÍNICA</div>
+    </div>
+    <a href="#" class="cta-button">Agende sua consulta</a>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Excelência em<br>Cirurgia Bariátrica<br>e Aparelho Digestivo<br>em Cuiabá</h1>
+      <a href="#" class="hero-cta">Agendar consulta</a>
+    </div>
+    <div class="hero-image">
+      <img src="images/doctor-hero.jpg" alt="Médico especialista" id="doctor-image">
+    </div>
+  </section>
+
+  <!-- ESPECIALIDADES -->
+  <section class="especialidades">
+    <div class="especialidades-grid">
+      <div class="especialidade">
+        <div class="especialidade-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+          </svg>
+        </div>
+        <h3>Cirurgia Bariátrica<br>e Metabólica</h3>
+      </div>
+      <div class="especialidade">
+        <div class="especialidade-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+          </svg>
+        </div>
+        <h3>Hérnias</h3>
+      </div>
+      <div class="especialidade">
+        <div class="especialidade-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
+          </svg>
+        </div>
+        <h3>Refluxo<br>Gastroesofágico</h3>
+      </div>
+      <div class="especialidade">
+        <div class="especialidade-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+          </svg>
+        </div>
+        <h3>Vesícula</h3>
+      </div>
+      <div class="especialidade">
+        <div class="especialidade-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
+          </svg>
+        </div>
+        <h3>Aparelho<br>Digestivo</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORPO CLÍNICO -->
+  <section class="corpo-clinico">
+    <h2>Corpo Clínico</h2>
+    <div class="medicos-grid">
+      <div class="medico">Dr. Andre do Carmo</div>
+      <div class="medico">Dr. Luiz Fernando Ioris</div>
+      <div class="medico">Dr. José Alfredo Granja</div>
+      <div class="medico">Dr. José Carlos Costa Marques</div>
+      <div class="medico">Dr. Thiago A. Sartori</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-info">
+        <div class="footer-item">
+          <span>📍</span>
+          <span>Av. Marechal Deodoro, 582<br>Centro, Cuiabá - MT</span>
+        </div>
+        <div class="footer-item">
+          <span>📞</span>
+          <span>(65) 3323-9282</span>
+        </div>
+      </div>
+      <div class="footer-social">
+        <a href="#" class="social-icon">f</a>
+        <a href="#" class="social-icon">📷</a>
+        <a href="#" class="social-icon">a</a>
+        <a href="#" class="social-icon">🌐</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+
